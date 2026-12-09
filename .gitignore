@@ -1,0 +1,25 @@
+
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+venv/
+.venv/
+
+# Memory evidence - NEVER upload
+evidence/
+*.raw
+*.dmp
+*.mem
+
+# Local forensic output
+results/
+*.pdf
+
+# Environment and editor
+.env
+.vscode/
+.DS_Store
